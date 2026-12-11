@@ -1,5 +1,12 @@
 # Wavelength: Nittany AI technical evidence report
 
+Submission repository: [DT2948/wavelength](https://github.com/DT2948/wavelength),
+an official fork of the team's collaborative HackPSU repository. It includes the
+reviewed documentation from upstream PR #3 and preserves all contributors and
+experimental artifacts. The fork's description accurately identifies embedded
+preference learning. Metadata permission failures discussed below refer to the
+original upstream repository during the source audit, not to this submission fork.
+
 Audit: December 11, 2026. Production revision examined:
 `700d6256d2e767c381941da10049dd96205f67f0`. Proposed MVP window: January–March 2027.
 This report separates source implementation, reproduced host results, historical
@@ -22,7 +29,7 @@ acknowledged controls and PC playback. They do not establish a successful ML-ena
 target build or the full physical learned A–B–A–B sequence. Saved v3 predates ML
 integration. The proposal must preserve this distinction. [T1][H1][H2]
 
-The public GitHub description incorrectly mentions a locally hosted LLM. Its API
+At audit time, the upstream GitHub description incorrectly mentioned a locally hosted LLM. Its API
 confirmed the text; authenticated description/topic updates returned404 despite
 source push access. The repository owner must apply the replacement in section14.
 The README has been corrected on the documentation branch. No new license, release,
@@ -591,7 +598,7 @@ The432-byte value is host state, not compiled MCU memory. Analog schematics and
 assistive motivation do not establish standalone operation or efficacy. [V2][T1][H1]
 
 No corresponding LLM implementation or other current first-party Markdown LLM
-claim was found in the audited tree. GitHub metadata is **still incorrect**:
+claim was found in the audited tree. The **upstream metadata was still incorrect at audit time**:
 PATCH description and PUT topics returned404; permissions report push=true but
 admin/maintain=false. An owner can edit About or run:
 

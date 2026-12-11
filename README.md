@@ -1,5 +1,15 @@
 ﻿# Wavelength
 
+This is the team's **2026–2027 Nittany AI Challenge submission repository**,
+maintained under [Darsh Tejusinghani's GitHub account](https://github.com/DT2948).
+It is an official fork of our collaborative
+[HackPSU Fall 2026 repository](https://github.com/ayushp06/hackathon-fa26), preserving
+the original development history and attribution to Darsh Tejusinghani, Aditya
+Turaga, Ayush Pandejee and Ethan Myles Elemento. The reviewed documentation and
+evidence package from [upstream PR #3](https://github.com/ayushp06/hackathon-fa26/pull/3)
+are included below. The technical report distinguishes host results from physical
+hardware evidence and proposed MVP work.
+
 Wavelength is a personalized hearing-assistance proof of concept built during
 HackPSU Fall 2026. It combines STM32 audio processing, adaptive noise filtering,
 and an embedded learner that recalls a user's preferred noise-reduction strength
