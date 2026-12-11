@@ -401,8 +401,12 @@ establishes the rejected command or software root cause. No later rejection-fix
 commit exists remotely after700d625. Do not invent one. [H1][H2][G1]
 
 Tracked evidence includes ELF/HEX/BIN/player/source snapshots and schematic PDFs.
-No standalone hardware-photo or app-screenshot image files were found; the only
-tracked PNG is blank-splash.png. PDFs were not inspected for embedded images.
+No standalone hardware-photo or app-screenshot image files were found in the
+original source tree; blank-splash.png is a launch asset. The subsequent
+[proposal asset review](proposal-assets/README.md) inspected the schematic and
+historical-notes PDFs and added faithful schematic exports. The drawings are
+early single-microphone standalone proposals, not as-built dual-microphone wiring;
+the notes contain sketches, not authentic running-app screenshots.
 The supplied YouTube link is retained, but its contents could
 not be retrieved and are not independently reviewed learning proof. A physical
 evidence package needs dated photos, exact flashed build/flags/hash, command and
@@ -617,9 +621,12 @@ access-key patterns in first-party source/docs. Archive entry-name scans found n
 credential-named files. This is not an exhaustive history/PDF audit. Existing
 VALIDATION.md line6 includes a debugger identifier; manifests/setup docs contain
 machine-specific ports/output-device settings. Git authors contain personal email
-addresses. Values are not repeated here. Root hackathon PDF and schematic PDF
-content/metadata still need manual privacy review before proposal attachment;
-the available text scan did not parse PDFs. No private contact data is added.
+addresses. Values are not repeated here. The subsequent [proposal asset review](proposal-assets/README.md) rendered and
+reviewed all schematic and historical-notes PDF pages plus their metadata; no
+personal contact data was observed there. Existing netlists retain old absolute
+local source/library paths and are not recommended as proposal attachments. The
+unchanged brainstorming PDF is now [archived](archive/README.md). This does not
+constitute an exhaustive history audit. No private contact data is added.
 
 Before stronger claims: obtain ML-enabled build/flash evidence and hands-off
 physical recall/stationary traces; capture exact rejection ID/status/sequence if

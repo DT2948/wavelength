@@ -130,6 +130,10 @@ documents the experiment and remaining target checks. The root CMake project is 
 earlier synthetic DSP scaffold; its useful setup instructions are preserved in
 [scaffold-build.md](docs/scaffold-build.md).
 
+[Proposal visual assets and schematic review](docs/proposal-assets/README.md) provide
+faithful vector/300-DPI exports with explicit implemented-versus-proposed limits.
+[Historical application sketches](docs/archive/README.md) are archived separately.
+
 ## Repository guide and limitations
 
 | Path | Purpose |

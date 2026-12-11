@@ -1,0 +1,53 @@
+[
+  {
+    "source": "hardware/exports/AURA_circuit_schematic.pdf",
+    "source_sha256": "0e238d23e35f839bd0a6a14e139105034ed657edbf85b648b62a12ef9f3d451b",
+    "pdf": "docs/proposal-assets/schematics/AURA_circuit-cropped.pdf",
+    "png": "docs/proposal-assets/schematics/AURA_circuit-300dpi.png",
+    "crop_points": [
+      18.0,
+      18.0,
+      1852.8699951171875,
+      1456.02001953125
+    ],
+    "dpi": 300,
+    "pixels": [
+      7646,
+      5992
+    ]
+  },
+  {
+    "source": "hardware/exports/AURA_breadboard_schematic.pdf",
+    "source_sha256": "469f8059e823b4bb5449c3c5eb709740e151f955643d3ab19e0a1fe62471bad5",
+    "pdf": "docs/proposal-assets/schematics/AURA_breadboard-cropped.pdf",
+    "png": "docs/proposal-assets/schematics/AURA_breadboard-300dpi.png",
+    "crop_points": [
+      18.0,
+      18.0,
+      1665.780029296875,
+      1399.3199462890625
+    ],
+    "dpi": 300,
+    "pixels": [
+      6866,
+      5756
+    ]
+  },
+  {
+    "source": "hardware/exports/AURA_schematic.pdf",
+    "source_sha256": "86aced64db554f718fb73f9ece1ff727e7075859dd252a992ef49efb87ea6f3b",
+    "pdf": "docs/proposal-assets/schematics/AURA-cropped.pdf",
+    "png": "docs/proposal-assets/schematics/AURA-300dpi.png",
+    "crop_points": [
+      18.0,
+      18.0,
+      1665.7900390625,
+      1172.52001953125
+    ],
+    "dpi": 300,
+    "pixels": [
+      6866,
+      4811
+    ]
+  }
+]
